@@ -21,7 +21,7 @@ The code will be released soon.
 DUET contains 403 real RGB-HSI pairs captured with a Sony α6100 RGB camera and a Specim IQ hyperspectral camera
 mounted side by side.
 
-Download: [TODO](TODO)
+Download: [SOON](SOON)
 
 ## Citation
 
