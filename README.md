@@ -9,7 +9,7 @@ University of Milano-Bicocca
 [**Paper**](https://arxiv.org/abs/XXXX.XXXXX) · [**DUET dataset**](TODO)
 
 <p align="center">
-  <img src="assets/samples.pdf" width="100%" alt="Examples from the DUET dataset">
+  <img src="assets/samples.jpeg" width="100%" alt="Examples from the DUET dataset">
 </p>
 
 ## Code
