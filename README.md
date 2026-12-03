@@ -6,7 +6,15 @@ University of Milano-Bicocca
 
 [![arXiv](https://img.shields.io/badge/arXiv-2611.22699-b31b1b.svg)](https://arxiv.org/abs/2611.22699)
 
-[**Paper**](https://arxiv.org/abs/2611.22699) · [**DUET dataset**](SOON)
+[**Paper**](https://arxiv.org/abs/2611.22699)
+
+
+## DUET
+
+DUET contains 403 real RGB-HSI pairs captured with a Sony α6100 RGB camera and a Specim IQ hyperspectral camera
+mounted side by side.
+
+Download: [SOON](SOON)
 
 <p align="center">
   <img src="assets/samples.jpg" width="100%" alt="Examples from the DUET dataset">
@@ -17,17 +25,6 @@ University of Milano-Bicocca
 <p align="center">
   <img src="assets/tango.png" width="100%" alt="Overview of the TANGO architecture">
 </p>
-
-## Code
-
-The code will be released soon.
-
-## DUET dataset
-
-DUET contains 403 real RGB-HSI pairs captured with a Sony α6100 RGB camera and a Specim IQ hyperspectral camera
-mounted side by side.
-
-Download: [SOON](SOON)
 
 ## Citation
 
